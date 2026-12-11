@@ -94,6 +94,18 @@
   .legal{margin-top:16mm;font-size:8.8pt;line-height:1.5;color:#8a93a5;border-top:1px solid var(--line);padding-top:4mm}
   .legal b{color:var(--ink)}
   .mini{width:15mm;height:15mm;display:block}
+
+  /* lanzamiento */
+  .pill{display:inline-block;border:1px solid var(--warm);color:var(--warm);border-radius:20px;padding:2mm 5mm;font-size:9.5pt;font-weight:600;letter-spacing:.08em;margin-top:6mm}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:6mm;margin-top:8mm}
+  .feat{background:var(--paper);border-radius:3mm;padding:8mm 6mm;border-top:2mm solid var(--accent)}
+  .feat .tg{font-size:8.5pt;font-weight:700;letter-spacing:.14em;color:var(--accent);margin-bottom:2mm}
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin-top:8mm;align-items:stretch}
+  .flow div{background:var(--navy);color:#fff;border-radius:3mm;padding:5mm 3mm;font-size:10pt;font-weight:600;text-align:center;display:flex;align-items:center;justify-content:center;position:relative}
+  .flow div+div:before{content:"\2192";position:absolute;left:-3.2mm;top:50%;transform:translateY(-50%);color:var(--warm);font-size:11pt}
+  .date{margin-top:12mm;background:var(--navy);color:#fff;border-radius:4mm;padding:10mm;display:flex;justify-content:space-between;align-items:center;gap:6mm}
+  .date .d{font-size:24pt;font-weight:700;color:var(--warm);letter-spacing:-.01em}
+  .date p{color:var(--steel);margin:0}
 </style>
 </head>
 <body>
@@ -104,9 +116,10 @@
   <div class="tag">
     <h1>El Sistema Operativo de Ejecución<br>para Proyectos de Capital</h1>
     <p class="sub">Conecta lo que se decide en el directorio con lo que pasa en el turno,<br>y lee las señales humanas antes de que lleguen a los números de costo y plazo.</p>
+    <span class="pill">LANZAMIENTO · 15 DE ENERO DE 2027 · SISTEMA AGÉNTICO + GaaS</span>
     <p class="ja">最終の型 · el último patrón</p>
   </div>
-  <div class="foot">LAST KATA SYSTEM® · Brochure conceptual · Noviembre 2026</div>
+  <div class="foot">LAST KATA SYSTEM® · Brochure conceptual · Diciembre 2026</div>
 </section>
 
 <!-- 2 · PROBLEMA -->
@@ -126,7 +139,26 @@
   <div class="folio"><span>LAST KATA SYSTEM®</span><span>2</span></div>
 </section>
 
-<!-- 3 · QUÉ ES -->
+
+<!-- 3 · LANZAMIENTO -->
+<section class="page">
+  <div class="eyebrow">Lo nuevo en LKS</div>
+  <h2>Sistema Agéntico y Gobernanza como Servicio (GaaS)</h2>
+  <p class="lead">LKS incorpora un agente de inteligencia artificial sobre su ciclo de gobernanza y pasa a ofrecerse como servicio, para que su organización no tenga que armar la gobernanza por su cuenta.</p>
+  <div class="two">
+    <div class="feat"><div class="tg">SISTEMA AGÉNTICO</div><h3>Un agente que lee el sistema</h3>
+      <p>Toma los datos que LKS ya genera (avance, pérdidas con causa, restricciones y señal de seguridad psicológica), detecta patrones y propone respuestas adaptativas: cambios de planificación, intervención de liderazgo o un evento de mejora.</p></div>
+    <div class="feat"><div class="tg">GaaS · GOVERNANCE AS A SERVICE</div><h3>La gobernanza, entregada como servicio</h3>
+      <p>La gobernanza de 4 niveles de LKS (Steering Committee, Obeya, trisemanal y Plan del Día) disponible como servicio contratable, con la misma lógica Plan–Do–Check–Act en todos los niveles.</p></div>
+  </div>
+  <div class="flow"><div>Datos del sistema</div><div>Detección de patrones</div><div>Agente IA</div><div>Recomendaciones adaptativas</div></div>
+  <p class="note">Flujo conceptual del Sistema Agéntico.</p>
+  <div class="date"><div><div class="eyebrow" style="color:var(--steel)">Lanzamiento</div><div class="d">15 de enero de 2027</div></div>
+    <p style="max-width:75mm">Sistema Agéntico y GaaS disponibles desde esa fecha. Modalidad de contratación: <span class="ph-hold">[por definir]</span></p></div>
+  <div class="folio"><span>LAST KATA SYSTEM®</span><span>3</span></div>
+</section>
+
+<!-- 4 · QUÉ ES -->
 <section class="page">
   <div class="eyebrow">Arquitectura de gobernanza</div>
   <h2>Qué es LKS: 4 niveles × 2 partes</h2>
@@ -148,7 +180,7 @@
     <div class="step"><b>4 · APRENDER</b><h3>Escalar con causa</h3><p>Las pérdidas recurrentes escalan al nivel que puede resolverlas.</p></div>
   </div>
   <p class="note">La misma lógica Plan–Do–Check–Act se repite en todos los niveles: cada atraso llega con su causa y cada decisión deja su porqué.</p>
-  <div class="folio"><span>LAST KATA SYSTEM®</span><span>3</span></div>
+  <div class="folio"><span>LAST KATA SYSTEM®</span><span>4</span></div>
 </section>
 
 <!-- 4 · NÚCLEO HUMANO -->
@@ -160,7 +192,7 @@
       <div class="tick"><i>1</i><div><h3>Medición anónima en rutina</h3><p>Al cierre de cada reunión, LKS mide cómo se siente el equipo para hablar, advertir riesgos y pedir ayuda.</p></div></div>
       <div class="tick"><i>2</i><div><h3>Se cruza con el desempeño</h3><p>Esa señal se compara con los indicadores técnicos del proyecto (avance, productividad, cumplimiento de lo liberado).</p></div></div>
       <div class="tick"><i>3</i><div><h3>Alerta temprana de proyecto</h3><p>El sistema avisa con semanas de anticipación, antes de que caigan el costo y el plazo.</p></div></div>
-      <p class="note" style="margin-top:6mm">Modelo propietario de medición, con protección de propiedad intelectual en curso.</p>
+      <p class="note" style="margin-top:6mm">Modelo propietario de medición, protegido por patente.</p>
     </div>
     <div class="signal">
       <h3>Concepto: la señal humana se mueve primero</h3>
@@ -187,7 +219,7 @@
       <div class="card"><h3>Decisiones con su porqué</h3><p>Todo lo que sube o baja entre Dueño y Contratista queda trazado.</p></div>
     </div>
   </div>
-  <div class="folio"><span>LAST KATA SYSTEM®</span><span>4</span></div>
+  <div class="folio"><span>LAST KATA SYSTEM®</span><span>5</span></div>
 </section>
 
 <!-- 5 · VALOR Y EVIDENCIA -->
@@ -218,7 +250,7 @@
     <div class="kpi"><div class="v">1,58 <span>→</span> 1,02</div><div class="t">Factor de productividad<br>Sala de chancado primario, 3 meses</div></div>
   </div>
   <p class="note">Resultados de casos específicos; no constituyen una garantía de desempeño en otros proyectos.</p>
-  <div class="folio"><span>LAST KATA SYSTEM®</span><span>5</span></div>
+  <div class="folio"><span>LAST KATA SYSTEM®</span><span>6</span></div>
 </section>
 
 <!-- 6 · RUTA Y CONTACTO -->
@@ -244,9 +276,9 @@
 
   <div class="legal">
     <b>LAST KATA SYSTEM®</b> es marca registrada en Chile ante el Instituto Nacional de Propiedad Industrial (INAPI), registro N.º 1517729, vigente hasta el 18 de noviembre de 2036. La protección se otorga al conjunto (logotipo y denominación); no se reivindica uso exclusivo sobre la palabra «SYSTEM» considerada aisladamente.
-    <br>Metodología y tecnología con protección de propiedad intelectual en curso. Las cifras corresponden a casos anonimizados y las imágenes son ilustraciones conceptuales.
+    <br>Metodología y tecnología protegidas por patente <span class="ph-hold">[N.º de patente]</span>. El Sistema Agéntico y GaaS estarán disponibles desde el lanzamiento del 15 de enero de 2027. Las cifras corresponden a casos anonimizados y las imágenes son ilustraciones conceptuales.
   </div>
-  <div class="folio"><span>LAST KATA SYSTEM® · Brochure conceptual · Noviembre 2026</span><span>6</span></div>
+  <div class="folio"><span>LAST KATA SYSTEM® · Brochure conceptual · Diciembre 2026</span><span>7</span></div>
 </section>
 
 </body>
